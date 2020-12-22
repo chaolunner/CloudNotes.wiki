@@ -1,0 +1,5 @@
+- [TexturePacker](https://www.codeandweb.com/texturepacker) - 图集打包工具
+- [OBS Studio](https://obsproject.com) - 录屏工具
+- [diagrams.net](https://www.diagrams.net/) - 在线绘制图表
+  - [如何使用Mermaid语法创建图表](https://www.diagrams.net/blog/mermaid-diagrams)
+  - [如何使用text文本来创建图表](https://www.diagrams.net/blog/insert-from-text)
