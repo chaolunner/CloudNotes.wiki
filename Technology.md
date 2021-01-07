@@ -7,5 +7,3 @@
 - [Unity](https://github.com/chaolunner/CloudNotes/wiki/Technology-Unity) -> [性能](https://github.com/chaolunner/CloudNotes/wiki/Technology-Performance) -> [DOTS](https://github.com/chaolunner/CloudNotes/wiki/Technology-DOTS) -> [GC](https://github.com/chaolunner/CloudNotes/wiki/Technology-GC)
 
 - [序列化](https://github.com/chaolunner/CloudNotes/wiki/Technology-Serialization)
-
-- [Jenkins](https://github.com/chaolunner/CloudNotes/wiki/Technology-Jenkins)

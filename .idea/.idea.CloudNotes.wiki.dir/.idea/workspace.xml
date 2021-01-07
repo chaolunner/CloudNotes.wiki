@@ -19,7 +19,20 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="" />
+    <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/contentModel.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/contentModel.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Experience-Jenkins.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Jenkins.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-checkout-timeout.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-checkout-timeout.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-connect-repository.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-connect-repository.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-create-pipeline.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-create-pipeline.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-git-lfs-pull-after-checkout.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-git-lfs-pull-after-checkout.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-open-blue-ocean.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-open-blue-ocean.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Technology/nohup.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/nohup.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Technology-Jenkins.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Technology.md" beforeDir="false" afterPath="$PROJECT_DIR$/Technology.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -32,51 +45,10 @@
     <setting file="file://$PROJECT_DIR$/Scripts/VirtualKeyboard.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="IdeDocumentHistory">
-    <option name="CHANGED_PATHS">
-      <list>
-        <option value="$PROJECT_DIR$/documents/Technology.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Scriptable-Rendering-Pipeline.md" />
-        <option value="$PROJECT_DIR$/documents/technology/C-C++.md" />
-        <option value="$PROJECT_DIR$/documents/technology/CG.md" />
-        <option value="$PROJECT_DIR$/documents/technology/DOTS.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Illumination-Model.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Jenkins.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Math.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Matrix.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Serialization.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Shader.md" />
-        <option value="$PROJECT_DIR$/documents/technology/Sort.md" />
-        <option value="$PROJECT_DIR$/Technology.md" />
-        <option value="$PROJECT_DIR$/Technology-C-C++.md" />
-        <option value="$PROJECT_DIR$/Technology-CG.md" />
-        <option value="$PROJECT_DIR$/Technology-DOTS.md" />
-        <option value="$PROJECT_DIR$/Technology-Illumination-Model.md" />
-        <option value="$PROJECT_DIR$/Technology-Jenkins.md" />
-        <option value="$PROJECT_DIR$/Technology-Math.md" />
-        <option value="$PROJECT_DIR$/Technology-Matrix.md" />
-        <option value="$PROJECT_DIR$/Technology-Scriptable-Rendering-Pipeline.md" />
-        <option value="$PROJECT_DIR$/Technology-Serialization.md" />
-        <option value="$PROJECT_DIR$/Technology-Shader.md" />
-        <option value="$PROJECT_DIR$/Technology-Sort.md" />
-        <option value="$PROJECT_DIR$/Mac-OS.md" />
-        <option value="$PROJECT_DIR$/Win-10.md" />
-        <option value="$PROJECT_DIR$/XiaoMi-Router.md" />
-        <option value="$PROJECT_DIR$/Home.md" />
-        <option value="$PROJECT_DIR$/Scripts/VirtualKeyboard.cs" />
-        <option value="$PROJECT_DIR$/Experience-Input.md" />
-        <option value="$PROJECT_DIR$/Experience-Camera.md" />
-        <option value="$PROJECT_DIR$/Experience-DOTS.md" />
-        <option value="$PROJECT_DIR$/Experience.md" />
-        <option value="$PROJECT_DIR$/Experience-XR.md" />
-        <option value="$PROJECT_DIR$/Experience-Rendering.md" />
-        <option value="$PROJECT_DIR$/Experience-EasyDecal.md" />
-        <option value="$PROJECT_DIR$/Experience-Git.md" />
-        <option value="$PROJECT_DIR$/Experience-Jenkins.md" />
-        <option value="$PROJECT_DIR$/Experience-ShareSDK.md" />
-        <option value="$PROJECT_DIR$/Experience-UI.md" />
-        <option value="$PROJECT_DIR$/Experience-XCode.md" />
-      </list>
-    </option>
+    <changedPaths>
+      <option value="$PROJECT_DIR$/Experience-Jenkins.md" />
+      <option value="$PROJECT_DIR$/Technology.md" />
+    </changedPaths>
   </component>
   <component name="ProjectId" id="1lg4TVO2FntDnDVeHu0gQ1vv6uH" />
   <component name="ProjectViewState">
@@ -101,6 +73,7 @@
       <workItem from="1608005413808" duration="19900000" />
       <workItem from="1608032025822" duration="12922000" />
       <workItem from="1608086796909" duration="113000" />
+      <workItem from="1610003254610" duration="1852000" />
     </task>
     <servers />
   </component>
