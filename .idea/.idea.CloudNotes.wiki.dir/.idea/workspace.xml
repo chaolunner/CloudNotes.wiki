@@ -20,15 +20,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/Experience-Go.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Experience-Python.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Experience-Rider.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Experience-Serialization.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Experience.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Technology-Serialization.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Batch.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Technology.md" beforeDir="false" afterPath="$PROJECT_DIR$/Technology.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Experience-Rider.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Rider.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,6 +74,7 @@
       <workItem from="1608086796909" duration="113000" />
       <workItem from="1610003254610" duration="1852000" />
       <workItem from="1610350863839" duration="3045000" />
+      <workItem from="1610354052250" duration="55000" />
     </task>
     <servers />
   </component>
