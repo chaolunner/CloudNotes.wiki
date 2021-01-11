@@ -20,17 +20,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/contentModel.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/contentModel.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Experience-Go.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Experience-Python.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Experience-Rider.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Experience-Serialization.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Experience-Jenkins.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Jenkins.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-checkout-timeout.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-checkout-timeout.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-connect-repository.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-connect-repository.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-create-pipeline.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-create-pipeline.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-git-lfs-pull-after-checkout.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-git-lfs-pull-after-checkout.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/jenkins-open-blue-ocean.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/jenkins-open-blue-ocean.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Technology/nohup.png" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/nohup.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Technology-Jenkins.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Experience.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Technology-Serialization.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Batch.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Technology.md" beforeDir="false" afterPath="$PROJECT_DIR$/Technology.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,7 +44,16 @@
   <component name="IdeDocumentHistory">
     <changedPaths>
       <option value="$PROJECT_DIR$/Experience-Jenkins.md" />
+      <option value="$PROJECT_DIR$/Technology-Serialization.md" />
+      <option value="$PROJECT_DIR$/Technology-Scriptable-Rendering-Pipeline.md" />
+      <option value="$PROJECT_DIR$/Experience.md" />
+      <option value="$PROJECT_DIR$/Experience-Go.md" />
+      <option value="$PROJECT_DIR$/Experience-Python.md" />
+      <option value="$PROJECT_DIR$/Experience-Serialization.md" />
+      <option value="$PROJECT_DIR$/Experience-Batch.md" />
       <option value="$PROJECT_DIR$/Technology.md" />
+      <option value="$PROJECT_DIR$/Home.md" />
+      <option value="$PROJECT_DIR$/Experience-Rider.md" />
     </changedPaths>
   </component>
   <component name="ProjectId" id="1lg4TVO2FntDnDVeHu0gQ1vv6uH" />
@@ -57,9 +63,10 @@
   </component>
   <component name="PropertiesComponent">
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="nodejs_package_manager_path" value="npm" />
-    <property name="settings.editor.selected.configurable" value="configurable.group.appearance" />
+    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
     <property name="vue.rearranger.settings.migration" value="true" />
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
@@ -74,6 +81,7 @@
       <workItem from="1608032025822" duration="12922000" />
       <workItem from="1608086796909" duration="113000" />
       <workItem from="1610003254610" duration="1852000" />
+      <workItem from="1610350863839" duration="3045000" />
     </task>
     <servers />
   </component>
@@ -96,24 +104,5 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-  </component>
-  <component name="WindowStateProjectService">
-    <state x="2580" y="320" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1608034274226">
-      <screen x="1920" y="0" width="1920" height="1040" />
-    </state>
-    <state x="2580" y="320" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1608034274226" />
-    <state x="297" y="115" width="1508" height="912" key="find.popup" timestamp="1608009819301">
-      <screen x="0" y="0" width="1920" height="1040" />
-    </state>
-    <state x="297" y="115" width="1508" height="912" key="find.popup/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1608009819301" />
-    <state x="616" y="242" key="run.anything.popup" timestamp="1608044542535">
-      <screen x="0" y="0" width="1920" height="1040" />
-    </state>
-    <state x="616" y="242" key="run.anything.popup/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1608044542535" />
-    <state x="623" y="225" width="672" height="678" key="search.everywhere.popup" timestamp="1608036507378">
-      <screen x="0" y="0" width="1920" height="1040" />
-    </state>
-    <state x="623" y="225" width="672" height="678" key="search.everywhere.popup/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1608036507378" />
-    <state x="2543" y="225" width="672" height="678" key="search.everywhere.popup/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1608024054349" />
   </component>
 </project>
