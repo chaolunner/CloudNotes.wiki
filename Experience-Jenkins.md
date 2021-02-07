@@ -1,13 +1,39 @@
 ﻿配置Jenkins
 ---
 
+- 安装 Git 插件
+
+  [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-git-plugin.png]]
+
 - 安装 Unity3d 插件
 
-  [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/PluginManager.png]]
+  [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-unity-plugin.png]]
   
 - Manage Jenkins -> Global Tool Configuration
 
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/GlobalToolConfiguration.png]]
+
+  这里需要注意的是，如果你的项目开启了LFS功能，而你并没有安装git lfs的话，那么你可能会遇到以下错误：
+  ```
+  hudson.plugins.git.GitException: Command "/usr/bin/git checkout -f 73df1c09462e5ba09801205b05d0d24290784635" returned status code 128:
+  stdout:
+  stderr: git-lfs filter-process: git-lfs: command not found
+  fatal: the remote end hung up unexpectedly
+  ```
+  
+  **解决方法：**
+  
+  - 使用命令 `$ which git-lsf` 查看是否安装了LFS
+  - 如果没有安装，则执行如下命令
+    ```
+    $ brew install git-lfs
+    $ git lfs install
+    ```
+  - 如果已经安装，则通过如下命令
+    ```
+    $ git --exec-path
+    ```
+    获得git的默认访问路径，将 git-lfs 移动到该路径下
   
 - 添加 Android Sdk
 

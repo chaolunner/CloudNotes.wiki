@@ -20,7 +20,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/Experience-Rider.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Rider.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Images/Experience/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Images/Experience/jenkins-git-plugin.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Images/Experience/jenkins-unity-plugin.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Experience-Jenkins.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Jenkins.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Experience/PluginManager.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,7 +40,6 @@
   </component>
   <component name="IdeDocumentHistory">
     <changedPaths>
-      <option value="$PROJECT_DIR$/Experience-Jenkins.md" />
       <option value="$PROJECT_DIR$/Technology-Serialization.md" />
       <option value="$PROJECT_DIR$/Technology-Scriptable-Rendering-Pipeline.md" />
       <option value="$PROJECT_DIR$/Experience.md" />
@@ -46,6 +50,7 @@
       <option value="$PROJECT_DIR$/Technology.md" />
       <option value="$PROJECT_DIR$/Home.md" />
       <option value="$PROJECT_DIR$/Experience-Rider.md" />
+      <option value="$PROJECT_DIR$/Experience-Jenkins.md" />
     </changedPaths>
   </component>
   <component name="ProjectId" id="1lg4TVO2FntDnDVeHu0gQ1vv6uH" />
@@ -75,6 +80,7 @@
       <workItem from="1610003254610" duration="1852000" />
       <workItem from="1610350863839" duration="3045000" />
       <workItem from="1610354052250" duration="55000" />
+      <workItem from="1612679892511" duration="1288000" />
     </task>
     <servers />
   </component>
