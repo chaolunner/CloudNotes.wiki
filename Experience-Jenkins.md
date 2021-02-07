@@ -53,6 +53,19 @@
     
     [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/Build.png]]
 
+- 重置Jenkins的build序号
+
+  Manage Jenkins -> Script Console
+
+  ```
+  item = Jenkins.instance.getItemByFullName("<你创建的打包管线的名称>")
+  // 清除所有的历史记录重新开始
+  item.builds.each() { build ->
+    build.delete()
+  }
+  item.updateNextBuildNumber(1)
+  ```
+  
 Blue Ocean
 ---
 

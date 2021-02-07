@@ -20,12 +20,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c165639f-cd91-4b99-9132-be490ee48261" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/Images/Experience/debug.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Images/Experience/jenkins-git-plugin.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Images/Experience/jenkins-unity-plugin.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CloudNotes.wiki.dir/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Experience-Jenkins.md" beforeDir="false" afterPath="$PROJECT_DIR$/Experience-Jenkins.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/Experience/PluginManager.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Experience/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/Images/Experience/debug.log" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,6 +77,7 @@
       <workItem from="1610350863839" duration="3045000" />
       <workItem from="1610354052250" duration="55000" />
       <workItem from="1612679892511" duration="1288000" />
+      <workItem from="1612697482181" duration="116000" />
     </task>
     <servers />
   </component>
