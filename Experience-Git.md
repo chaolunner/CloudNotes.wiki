@@ -13,7 +13,34 @@
       m_SerializationMode: 2
       ```
 - 启用[Git Large File Storage](https://git-lfs.github.com/)通过添加[.gitattributes](https://github.com/chaolunner/CloudNotes/blob/master/.gitattributes)
-    
+
+缓存凭证
+---
+
+```
+git config --global credential.helper manager
+```
+
+删除历史记录
+---
+
+```
+# 克隆Repository
+git clone <repo-name>.git
+
+# 移除.git文件目录
+rm -rf .git
+
+# 仅使用最新内容重建本地仓库
+git init
+git add .
+git commit -m "Initial commit"
+
+# 推到Remote
+git remote add origin <repo-name>.git
+git push -u --force origin master
+```
+
 Git LFS 相关的错误
 ---
 
@@ -107,23 +134,3 @@ Git LFS 相关的错误
 - 在操作中你可能遇到如下问题：
 
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/BFGPushRejected.png]]
-  
-删除历史记录
----
-
-```
-# 克隆Repository
-git clone <repo-name>.git
-
-# 移除.git文件目录
-rm -rf .git
-
-# 仅使用最新内容重建本地仓库
-git init
-git add .
-git commit -m "Initial commit"
-
-# 推到Remote
-git remote add origin <repo-name>.git
-git push -u --force origin master
-```
