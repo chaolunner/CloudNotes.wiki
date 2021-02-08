@@ -5,6 +5,10 @@
 
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-git-plugin.png]]
 
+- 安装 Pipeline 插件
+
+  [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-pipeline-plugin.png]]
+
 - 安装 Unity3d 插件
 
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-unity-plugin.png]]
@@ -74,7 +78,9 @@ Blue Ocean
   - [Blue Ocean 插件安装](https://www.jenkins.io/doc/book/blueocean/)
 
     Blue Ocean 提升 Jenkins 原有流水线的可视化程度
+  
 - 创建一条流水线
+  
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-open-blue-ocean.png]]
   
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/jenkins-create-pipeline.png]]
