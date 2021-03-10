@@ -14,6 +14,26 @@
       ```
 - 启用[Git Large File Storage](https://git-lfs.github.com/)通过添加[.gitattributes](https://github.com/chaolunner/CloudNotes/blob/master/.gitattributes)
 
+常用命令
+---
+
+```
+# 删除当前目录下没有被track过的文件和文件夹
+git clean -df
+
+# 还原当前目录下被track过的文件
+git reset --hard
+
+# 将当前目录下所有变化的文件，放入暂存区
+$ git add .
+
+# 将指定目录下所有变化的文件，放入暂存区
+$ git add <directory>
+
+# 合并某个分支上的单个commit到当前分支
+git cherry-pick 62ecb3
+```
+
 缓存凭证
 ---
 
