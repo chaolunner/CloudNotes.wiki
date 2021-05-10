@@ -32,6 +32,9 @@ $ git add <directory>
 
 # 合并某个分支上的单个commit到当前分支
 git cherry-pick 62ecb3
+
+# 刷新远程仓库分支列表
+git remote update origin -p
 ```
 
 缓存凭证
