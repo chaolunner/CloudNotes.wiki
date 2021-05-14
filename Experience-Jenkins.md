@@ -147,13 +147,17 @@ Blue Ocean
   
   遇到的一些问题：
   
-  **Cannot run program "nohup"**
+  - Cannot run program "nohup"
   
-  [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/nohup.png]]
+    [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/nohup.png]]
   
-  添加以下路径到系统环境变量**PATH**
-  - `C:\Program Files\Git\bin`
-  - `C:\Program Files\Git\usr\bin`
+    添加以下路径到系统环境变量**PATH**
+    - `C:\Program Files\Git\bin`
+    - `C:\Program Files\Git\usr\bin`
+  - 使用Java Web连接的节点，控制台输出的中文乱码
+    
+    使用命令行启动并在命令行中添加`-Dfile.encoding=UTF-8`
+
 - 选择参数
   ```
   def buildCommand // 全局变量
