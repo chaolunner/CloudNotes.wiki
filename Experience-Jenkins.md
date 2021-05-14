@@ -178,6 +178,19 @@ Blue Ocean
     }
     ```
 
+  - 如何安全的切换节点
+
+    ```
+    def agentLabel = "master"
+
+    if (env.node) {
+        agentLabel = "${node}"
+    }
+
+    pipeline {
+    }
+    ```
+
 - 选择参数
   ```
   def buildCommand // 全局变量
