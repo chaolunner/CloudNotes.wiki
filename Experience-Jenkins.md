@@ -178,6 +178,10 @@ Blue Ocean
     }
     ```
 
+  - 不同平台下的节点怎么选择Git
+
+    Dashboard -> Nodes -> <Node Name> -> Configure -> Tool Locations 添加Git（例：`"C:\Program Files\Git\cmd\git.exe"`）
+
   - 如何安全的切换节点
 
     ```
