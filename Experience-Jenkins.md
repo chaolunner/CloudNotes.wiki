@@ -158,6 +158,26 @@ Blue Ocean
     
     使用命令行启动并在命令行中添加`-Dfile.encoding=UTF-8`
 
+  - 如何根据不同平台设置不同的环境变量
+
+    ```
+    agent any
+
+    stages {
+		stage('设置环境') {
+			when {
+				equals expected: "Windows_NT", actual: env.OS
+			}
+			
+			steps {
+				script {
+					env.Path = "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Git\\cmd;C:\\Program Files\\Git\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\TortoiseGit\\bin;C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python37;C:\\Python27"
+				}
+			}
+		}
+    }
+    ```
+
 - 选择参数
   ```
   def buildCommand // 全局变量
