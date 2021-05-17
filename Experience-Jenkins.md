@@ -195,6 +195,19 @@ Blue Ocean
     }
     ```
 
+  - `$BUILD_USER_ID` 环境变量不可用
+
+    需要安装**Jenkins user build vars plugin**插件
+
+    在Pipeline中使用如下方法调用：
+    ```
+    steps {
+        wrap([$class: 'BuildUser']) {
+            sh 'echo "${BUILD_USER}"'
+        }
+    }
+    ```
+
 - 选择参数
   ```
   def buildCommand // 全局变量
