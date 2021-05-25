@@ -208,6 +208,20 @@ Blue Ocean
     }
     ```
 
+  - 如何使用Python脚本获取当前构建的日志
+
+    ```
+    import requests
+    from requests.auth import HTTPBasicAuth
+
+    def get_log():
+        url = <${BUILD_URL}> + "consoleText"
+        r = requests.get(url=url, auth=HTTPBasicAuth('<Username>', '<Password>'), verify=False)
+        r.encoding = "utf-8"
+        text = r.text.replace("\ufffd", "")
+        return text
+    ```
+
 - 选择参数
   ```
   def buildCommand // 全局变量
