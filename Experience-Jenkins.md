@@ -145,83 +145,6 @@ Blue Ocean
   }
   ```
   
-  遇到的一些问题：
-  
-  - Cannot run program "nohup"
-  
-    [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/nohup.png]]
-  
-    添加以下路径到系统环境变量**PATH**
-    - `C:\Program Files\Git\bin`
-    - `C:\Program Files\Git\usr\bin`
-  - 使用Java Web连接的节点，控制台输出的中文乱码
-    
-    使用命令行启动并在命令行中添加`-Dfile.encoding=UTF-8`
-
-  - 如何根据不同平台设置不同的环境变量
-
-    ```
-    agent any
-
-    stages {
-		stage('设置环境') {
-			when {
-				equals expected: "Windows_NT", actual: env.OS
-			}
-			
-			steps {
-				script {
-					env.Path = "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Git\\cmd;C:\\Program Files\\Git\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\TortoiseGit\\bin;C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python37;C:\\Python27"
-				}
-			}
-		}
-    }
-    ```
-
-  - 不同平台下的节点怎么选择Git
-
-    Dashboard -> Nodes -> <Node Name> -> Configure -> Tool Locations 添加Git（例：`"C:\Program Files\Git\cmd\git.exe"`）
-
-  - 如何安全的切换节点
-
-    ```
-    def agentLabel = "master"
-
-    if (env.node) {
-        agentLabel = "${node}"
-    }
-
-    pipeline {
-    }
-    ```
-
-  - `$BUILD_USER_ID` 环境变量不可用
-
-    需要安装**Jenkins user build vars plugin**插件
-
-    在Pipeline中使用如下方法调用：
-    ```
-    steps {
-        wrap([$class: 'BuildUser']) {
-            sh 'echo "${BUILD_USER}"'
-        }
-    }
-    ```
-
-  - 如何使用Python脚本获取当前构建的日志
-
-    ```
-    import requests
-    from requests.auth import HTTPBasicAuth
-
-    def get_log():
-        url = <${BUILD_URL}> + "consoleText"
-        r = requests.get(url=url, auth=HTTPBasicAuth('<Username>', '<Password>'), verify=False)
-        r.encoding = "utf-8"
-        text = r.text.replace("\ufffd", "")
-        return text
-    ```
-
 - 选择参数
   ```
   def buildCommand // 全局变量
@@ -273,6 +196,85 @@ Blue Ocean
     }
   }
   ```
+
+踩过的坑
+---
+
+- Cannot run program "nohup"
+
+    [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/nohup.png]]
+    
+    添加以下路径到系统环境变量**PATH**
+    - `C:\Program Files\Git\bin`
+    - `C:\Program Files\Git\usr\bin`
+    
+- 使用Java Web连接的节点，控制台输出的中文乱码
+
+    使用命令行启动并在命令行中添加`-Dfile.encoding=UTF-8`
+
+- 如何根据不同平台设置不同的环境变量
+
+    ```
+    agent any
+    
+    stages {
+        stage('设置环境') {
+            when {
+                equals expected: "Windows_NT", actual: env.OS
+            }
+            
+            steps {
+                script {
+                    env.Path = "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\Git\\cmd;C:\\Program Files\\Git\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\TortoiseGit\\bin;C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python37;C:\\Python27"
+                }
+            }
+        }
+    }
+    ```
+
+- 不同平台下的节点怎么选择Git
+
+    Dashboard -> Nodes -> <Node Name> -> Configure -> Tool Locations 添加Git（例：`"C:\Program Files\Git\cmd\git.exe"`）
+
+- 如何安全的切换节点
+
+    ```
+    def agentLabel = "master"
+    
+    if (env.node) {
+        agentLabel = "${node}"
+    }
+    
+    pipeline {
+    }
+    ```
+
+- `$BUILD_USER_ID` 环境变量不可用
+
+    需要安装**Jenkins user build vars plugin**插件
+    
+    在Pipeline中使用如下方法调用：
+    ```
+    steps {
+        wrap([$class: 'BuildUser']) {
+            sh 'echo "${BUILD_USER}"'
+        }
+    }
+    ```
+
+- 如何使用Python脚本获取当前构建的日志
+
+    ```
+    import requests
+    from requests.auth import HTTPBasicAuth
+    
+    def get_log():
+        url = <${BUILD_URL}> + "consoleText"
+        r = requests.get(url=url, auth=HTTPBasicAuth('<Username>', '<Password>'), verify=False)
+        r.encoding = "utf-8"
+        text = r.text.replace("\ufffd", "")
+        return text
+    ```
 
 iOS构建
 ---
