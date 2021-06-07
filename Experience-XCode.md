@@ -110,3 +110,17 @@ Xcode build with exportOptionsPlist
 
       For App Store exports, should the package include symbols? Defaults to YES.
   ```
+
+发布版本时遇到的一些问题
+---
+
+- 问题 1：**This bundle is invalid. The key UIRequiredDeviceCapabilities in the Info.plist may not contain values that would prevent this application from running on devices that were supported by previous versions.**
+
+  原因：在你的应用程序进入商店后你将无法对 UIRequiredDeviceCapabilities 进行修改
+
+  解决：可以用 Xcode 打开新旧版本，并找到**Required device capabilities**项进行对比，使新版与旧版保持一致
+
+        如果你的新版本在 Required device capabilities 中添加有 metal 而旧版本中却没有，有可能是 Unity 升级导致 Graphics API 改变引起，
+        
+        可以尝试在 Unity 的 Player Settings -> Other Settings 中取消选择 Auto Graphics API 并添加 OpenGLES3 和 OpenGLES2 在 Metal 之后
+
