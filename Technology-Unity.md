@@ -1,3 +1,18 @@
+常见问题总结
+---
+
+- 面向对象 - 抽象，封装，继承，多态
+- 值类型和引用类型的区别 - 值类型变量直接把变量的值保存在堆栈中，引用类型的变量把实际数据的地址保存在堆栈中，而实际数据则保存在堆中
+- 协同程序 - 迭代器，分帧，延时
+- 物理碰撞 - OBB（本地坐标），AABB（世界坐标）
+- 脚本生命周期 - Awake->OnEnable->Start->Update->FixedUpdate->LateUpdate->OnGUI->OnDisable->OnDestroy
+- FixedUpdate - 帧率过低时，通过多次执行FixedUpdate方法来模拟真实的物理时间
+- 向量的点乘 - 点乘描述了两个向量的相似程度，结果越大两向量越相似，还可表示投影
+- 向量的叉乘 - 叉乘得到的向量垂直于原来的两个向量
+- 向量的归一化 - 标准化向量，用在只关心方向，不关心大小的时候
+- Unity引擎使用的坐标系 - 左手坐标系
+- 四元数 - 避免万向锁
+
 资源加载
 ---
 
@@ -62,17 +77,3 @@ RGB Compressed PVRTC 2 bits | 没有alpha通道的低质量高压缩 | 1/16 | �
 RGB Compressed ASTC 8x8 block | 没有alpha通道的低质量高压缩 | 1/16 | ★ | 无需 | tvOS (all)，iOS (A8)，Android (PowerVR 6XT，Mali T600 series，Adreno 400 series，Tegra K1) | 尽可能默认使用，在质量不满足时再考虑使用其他的格式 |
 RGB Compressed ASTC 6x6 block | 没有alpha通道的低质量高压缩 | 5/32 | ★★ | 无需 |  tvOS (all)，iOS (A8)，Android (PowerVR 6XT，Mali T600 series，Adreno 400 series，Tegra K1)  | 尽可能默认使用，在质量不满足时再考虑使用其他的格式 |
 RGB Compressed ASTC 4x4 block | 没有alpha通道的中质量中压缩 | 1/4 | ★★★ | 无需 |  tvOS (all)，iOS (A8)，Android (PowerVR 6XT，Mali T600 series，Adreno 400 series，Tegra K1)  | 尽可能默认使用，在质量不满足时再考虑使用其他的格式 |
-
-常见问题总结
----
-
-- 面向对象 - 抽象，封装，继承，多态
-- 值类型和引用类型的区别 - 值类型变量直接把变量的值保存在堆栈中，引用类型的变量把实际数据的地址保存在堆栈中，而实际数据则保存在堆中
-- 协同程序 - 迭代器，分帧，延时
-- 物理碰撞 - OBB（本地坐标），AABB（世界坐标）
-- 脚本生命周期 - Awake->OnEnable->Start->Update->FixedUpdate->LateUpdate->OnGUI->OnDisable->OnDestroy
-- FixedUpdate - 帧率过低时，通过多次执行FixedUpdate方法来模拟真实的物理时间
-- 向量的点乘 - 点乘描述了两个向量的相似程度，结果越大两向量越相似，还可表示投影
-- 向量的叉乘 - 叉乘得到的向量垂直于原来的两个向量
-- 向量的归一化 - 标准化向量，用在只关心方向，不关心大小的时候
-
