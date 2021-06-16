@@ -12,6 +12,7 @@
 - 向量的归一化 - 标准化向量，用在只关心方向，不关心大小的时候
 - Unity引擎使用的坐标系 - 左手坐标系
 - 四元数 - 避免万向锁
+- material 和 shareMaterial 区别 - Renderer.material每次调用都会生成一个新的material到内存中去，这在销毁物体的时候需要我们手动去销毁该material，否则会一直存在内存中。也可以在场景替换的时候使用Resources.UnloadUnusedAssets去统一释放。Renderer.sharedMaterial并不会生成新的material，而是直接在原material上修改，并且修改后的设置会被保存到工程中
 
 资源加载
 ---
