@@ -20,3 +20,31 @@ EmmyLua
 - 打断点调试
   
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/emmy-debug.png]]
+
+- 无法断点的情况
+  - 使用了自定义加载
+    ```
+    private void Start () 
+    {
+        luaenv = new LuaEnv();
+        luaenv.AddLoader(LuaLoader);
+        luaenv.DoString 
+            (
+                @"
+                require 'Lua.<ModuleName>.<ScriptName>'
+                 "
+            );    
+    }
+
+    private byte[] LuaLoader(ref string filepath)
+    {
+        string path = filepath.Replace(".", "/") + ".lua.txt";
+        // 错误：像这样在获取到正确的路径之后，没有将值赋回给filepath，就会导致无法断点！
+        scriptPath = Path.Combine(<RootPath>, path);
+        byte[] result = File.ReadAllBytes(scriptPath);
+        // 正确
+        filepath= Path.Combine(<RootPath>, path);
+        byte[] result = File.ReadAllBytes(filepath);
+        return result;
+    }
+    ```
