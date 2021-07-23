@@ -35,6 +35,9 @@ git cherry-pick 62ecb3
 
 # 刷新远程仓库分支列表
 git remote update origin -p
+
+# 生成 SSH 公钥
+ssh-keygen -t rsa -b 4096 -C"<添加注释>"
 ```
 
 缓存凭证
