@@ -12,6 +12,7 @@
 编程语言
 ---
 
+- [XLua](https://github.com/chaolunner/CloudNotes/wiki/Experience-XLua)
 - [Python](https://github.com/chaolunner/CloudNotes/wiki/Experience-Python)
 - [Go](https://github.com/chaolunner/CloudNotes/wiki/Experience-Go)
 - [Batch](https://github.com/chaolunner/CloudNotes/wiki/Experience-Batch)
