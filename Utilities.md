@@ -28,7 +28,12 @@
     run '~/.tmux/plugins/tpm/tpm'
     ```
     - 执行 `~/.tmux/plugins/tpm/bin/install_plugins`
-  - `prefix` 默认 Ctrl + b
-  - `prefix + S` 保存
-  - `prefix + R` 恢复
-  - 启用鼠标模式后，需要按住 `Shift` 键来使用原始右键菜单
+  - 在正常终端模式下：
+    - `tmux` 直接新建一会话，并进入
+    - `tmux ls` 列出当前有哪些会话
+    - `tmux a -t <编号>` 连接回之前的会话
+  - Tmux模式下：
+    - `prefix` 默认 Ctrl + b
+    - `prefix + S` 保存
+    - `prefix + R` 恢复
+    - 启用鼠标模式后，需要按住 `Shift` 键来使用原始右键菜单
