@@ -16,6 +16,7 @@
 编程语言
 ---
 
+- [游戏编程模式](https://gpp.tkchu.me/)
 - [面向对象编程](https://github.com/chaolunner/CloudNotes/wiki/Technology-OOP)
 - [C/C++](https://github.com/chaolunner/CloudNotes/wiki/Technology-C-C++)
 - [Csharp](https://github.com/chaolunner/CloudNotes/wiki/Technology-Csharp)
