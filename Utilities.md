@@ -3,4 +3,5 @@
 - [diagrams.net](https://www.diagrams.net/) - 在线绘制图表
   - [如何使用Mermaid语法创建图表](https://www.diagrams.net/blog/mermaid-diagrams)
   - [如何使用text文本来创建图表](https://www.diagrams.net/blog/insert-from-text)
+- [Mermaid](https://mermaid-js.github.io/mermaid/#/README) - 代码绘制图表
 - [SSH](https://github.com/chaolunner/CloudNotes/wiki/SSH)
