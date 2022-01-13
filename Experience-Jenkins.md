@@ -276,6 +276,28 @@ Blue Ocean
         return text
     ```
 
+- 在MacOS的外接硬盘上构建安卓工程时报错
+    
+    ```
+    FAILURE: Build failed with an exception.
+
+    * Where:
+
+    Build file '/Volumes/T7/workspace/garden_affairs_Android_Develop_QA2/GGXCUnity/Temp/gradleOut/launcher/build.gradle' line: 3
+    
+    * What went wrong:
+
+    A problem occurred evaluating project ':launcher'.
+
+    > Failed to apply plugin [class 'org.gradle.api.plugins.BasePlugin']
+
+        > Could not create service of type OutputFilesRepository using ExecutionServices.createOutputFilesRepository().
+    ```
+
+    **Java没有全磁盘访问权限**
+
+    [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/java-full-disk-access.png]]
+
 iOS构建
 ---
 
