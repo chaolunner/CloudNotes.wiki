@@ -77,6 +77,24 @@ Git LFS 相关的错误
   [[https://github.com/chaolunner/CloudNotes/wiki/Images/Experience/ObjectDoesNotExistOnTheServer.png]]
   
   解决方法2：通过命令行上传全部文件`git lfs push --all origin master`
+
+- 错误2：Encountered 2 file(s) that should have been pointers, but weren’t
+
+  直接修改 `.gitattributes`，导致已在储存库中的文件没有正确的 Git LFS 连结
+
+  解决方法（这里以 `.fbs` 文件为例）：
+
+  - 先删掉 `.gitattributes`，让 Git LFS 不要跟踪任何文件
+  - 接着用 `git lfs track` 指令，来设定 Git LFS 要管理的文件
+    
+    这个指令的好处是它会把储存库中符合的文件也修改成 Git LFS 所需的格式，而直接修改 `.gitattributes` 就没有这个好处
+
+  - 设定好后，应该会有一堆文件变成已修改 (modified)，这时就可以用 `git commit` 指令提交修改了
+  ```
+  git rm .gitattributes
+  git lfs track "*.fbs"
+  git commit -m "Re-track *.fbs in git lfs"
+  ```
   
 [迁移现有的Repository数据到LFS](https://github.com/git-lfs/git-lfs/wiki/Tutorial)
 ---
